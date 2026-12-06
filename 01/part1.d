@@ -38,9 +38,10 @@ void main() {
         break;
       } else if (occurence > *topCrateEntry) {
         // We need to shift all the proceeding entries by one
+        int[NUM_TOP_ENTRIES] tempEntries = topEntries[];
         for (int j = i; j < topEntries.length - 1; j++) {
           auto temp = topEntries[j + 1];
-          topEntries[j + 1] = topEntries[j];
+          tempEntries[j + 1] = topEntries[j];
 
           // If we encounter a duplicate, we must break out.
           // Because of how the data layout works, only one duplicate
@@ -49,6 +50,8 @@ void main() {
             break;
           }
         }
+
+        topEntries[] = tempEntries[];
 
         // Then we can slot in the new entry
         topEntries[i] = crateID;
