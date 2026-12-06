@@ -10,7 +10,7 @@ void main() {
   immutable int NUM_TOP_ENTRIES = 3;
   int[NUM_TOP_ENTRIES] topEntries;
 
-  auto f = File("input.txt", "r");
+  auto f = File("01/input.txt", "r");
 
   foreach (string line; lines(f)) {
     int crateID = to!int(chomp(line));
