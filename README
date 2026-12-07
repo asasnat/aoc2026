@@ -1,3 +1,5 @@
+SPOILER WARNING! If you don't want to spoil any puzzle solutions for yourself, do NOT look any further into this repo.
+
 In this repo, I try to solve the Advent of Code (AoC) 2026 puzzles in the D programming language. This is meant both as an opportunity to explore the rich feature set of the D programming language (which I am very eager to use for my future projects), as well as a general programming exercise, since I consider myself to be a rather unsophisticated and inexperienced programmer.
 
 Please note that project is primarily meant to be built using the gdc compiler, which is part of the GNU Compiler Collection. Compiling it with another compiler (like dmd) should be possible, but will require some fiddling with the Makefile.
