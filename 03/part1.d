@@ -16,7 +16,7 @@ void main() {
     width = strMap[0].length;
     height = strMap.length;
 
-    map = new bool[height][width];
+    // map = new bool[height][width];
     foreach (size_t j; 0..height)
       foreach (size_t i; 0..width) {
         map[j][i] = strMap[j][i] == '#';
