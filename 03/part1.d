@@ -38,10 +38,7 @@ void main() {
 
       // Let a be the side length of a potential tree square arrangement. Initialise it to 1.
       size_t a = 1;
-      for (;;){
-        if (a + pivotX >= width) break;
-        if (a + pivotY >= height) break;
-
+      for (; a+pivotX < width && a+pivotY < height; a++){
         if (!map[pivotY][a + pivotX]) continue;
         if (!map[a + pivotY][pivotX]) continue;
         if (!map[a + pivotY][a + pivotX]) continue;
