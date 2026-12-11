@@ -31,7 +31,7 @@ char numToWaypoint(int n) {
 void main() {
   auto f = File("02/input.txt", "r");
 
-  // rearrange shit
+  // rearrange stuff
   string[] rearrangedLines;
   foreach (string line; lines(f)) {
     string chompedLine = chomp(line);
